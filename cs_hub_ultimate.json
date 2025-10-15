@@ -1,0 +1,106 @@
+{
+  "name": "CS HUB Ultimate",
+  "description": "Servidor completo de CS:GO/CS2 com trading, highlights, campeonatos e comunidade premium.",
+  "icon": null,
+  "roles": [
+    {"name": "Owner", "permissions": 8},
+    {"name": "Admin", "permissions": 8},
+    {"name": "Moderador", "permissions": 268435456},
+    {"name": "Assinante Premium 💎", "permissions": 0},
+    {"name": "Trader", "permissions": 0},
+    {"name": "Pro Player", "permissions": 0},
+    {"name": "Intermediário", "permissions": 0},
+    {"name": "Iniciante", "permissions": 0},
+    {"name": "Streamer", "permissions": 0},
+    {"name": "Criador de Conteúdo", "permissions": 0}
+  ],
+  "channels": [
+    {
+      "name": "INFORMAÇÕES",
+      "type": 4,
+      "children": [
+        {"name": "📌-regras", "type": 0},
+        {"name": "📢-anúncios", "type": 0},
+        {"name": "📅-calendário", "type": 0},
+        {"name": "📰-notícias-cs", "type": 0},
+        {"name": "❓-faq", "type": 0}
+      ]
+    },
+    {
+      "name": "GERAL",
+      "type": 4,
+      "children": [
+        {"name": "💬-chat-geral", "type": 0},
+        {"name": "🎯-off-topic", "type": 0},
+        {"name": "😂-memes", "type": 0},
+        {"name": "🎨-clipes-e-highlights", "type": 0},
+        {"name": "🎥-assistir-campeonatos", "type": 0}
+      ]
+    },
+    {
+      "name": "TRADING & DROPS",
+      "type": 4,
+      "permission_overwrites": [
+        {"id": "Trader", "allow": 1024, "deny": 0},
+        {"id": "Assinante Premium 💎", "allow": 0, "deny": 1024}
+      ],
+      "children": [
+        {"name": "💎-trading-skins", "type": 0},
+        {"name": "📋-procurando-item", "type": 0},
+        {"name": "💰-vendas-e-compras", "type": 0},
+        {"name": "📦-drops-da-comunidade", "type": 0},
+        {"name": "📈-mercado-de-skins", "type": 0}
+      ]
+    },
+    {
+      "name": "GAMEPLAY",
+      "type": 4,
+      "permission_overwrites": [
+        {"id": "Pro Player", "allow": 1024, "deny": 0},
+        {"id": "Intermediário", "allow": 1024, "deny": 0},
+        {"id": "Iniciante", "allow": 1024, "deny": 0}
+      ],
+      "children": [
+        {"name": "🎯-matchmaking", "type": 0},
+        {"name": "🧠-estratégias", "type": 0},
+        {"name": "🖼️-mapas-e-calls", "type": 0},
+        {"name": "🎥-demos-e-análises", "type": 0}
+      ]
+    },
+    {
+      "name": "PALPITES & EVENTOS",
+      "type": 4,
+      "children": [
+        {"name": "🔢-palpites-campeonatos", "type": 0},
+        {"name": "🏆-rank-palpiteiros", "type": 0},
+        {"name": "🎫-eventos", "type": 0}
+      ]
+    },
+    {
+      "name": "ASSINANTES PREMIUM",
+      "type": 4,
+      "permission_overwrites": [
+        {"id": "Assinante Premium 💎", "allow": 1024, "deny": 0},
+        {"id": "Trader", "allow": 0, "deny": 1024},
+        {"id": "Pro Player", "allow": 0, "deny": 1024}
+      ],
+      "children": [
+        {"name": "📊-alertas-de-skin", "type": 0},
+        {"name": "💡-tendências-do-mercado", "type": 0},
+        {"name": "🕵️-ofertas-secretas", "type": 0},
+        {"name": "💬-chat-assinantes", "type": 0}
+      ]
+    },
+    {
+      "name": "SALAS DE VOZ",
+      "type": 4,
+      "children": [
+        {"name": "🔊-geral", "type": 2},
+        {"name": "🎮-partida-1", "type": 2},
+        {"name": "🎮-partida-2", "type": 2},
+        {"name": "🎮-competitivo", "type": 2},
+        {"name": "🎶-música", "type": 2}
+      ]
+    }
+  ]
+}
